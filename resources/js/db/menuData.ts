@@ -53,3 +53,4 @@ export const menuData: MenuItemDataType[] = [
         link: "/contact",
     },
 ];
+ 
